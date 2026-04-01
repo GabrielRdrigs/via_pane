@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Via Pane</title>
+    <link rel="stylesheet" href="./lib/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./CSS/main.css">
+
+    <script src="./lib/bootstrap.bundle.min.js" defer></script>
+    <script src="./JS/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="container">
+                <h1>Via <span>Pane</span></h1>
+                <nav>
+                    <ul>
+                        <li ><a href="#color">Inicio</a></li>
+                        <li ><a  href="#text-container">Cardápio</a></li>
+                        <li ><a  href="#historia">Sobre Nós</a></li>
+                        <li ><a  href="#encomenda">Encomendas</a></li>
+                    </ul>
+                </nav>
+                <button>Fazer Pedido</button>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <div class="section-1">
+            <p id="color">Artesanal desde 2010</p>
+            <h2>O pão que aquece<span> de verdade</span></h2>
+
+            <p>Feito com fermentação natural, ingredientes selecionados e muito carinho. Todo dia, fresquinho.</p>
+            <div class="buttons">
+                <button>Ver cardapio</button>
+                <button>Encomendas</button>
+            </div>
+        </div>
+            <div id="carousel-exemplo" class="carousel carousel-fade slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div data-bs-interval="3000" class="carousel-item active">
+                        <img src="https://cdn.pixabay.com/photo/2017/05/15/01/18/baked-2313462_1280.jpg">
+                    </div>
+                    <div data-bs-interval="3000" class="carousel-item">
+                        <img src="https://cdn.pixabay.com/photo/2020/05/04/18/11/cup-cakes-5130050_1280.jpg">
+                    </div>
+                    <div data-bs-interval="3000" class="carousel-item">
+                        <img src="https://cdn.pixabay.com/photo/2017/08/06/06/43/pizza-2589575_1280.jpg">
+                    </div>
+                </div>
+                <button data-bs-target="#carousel-exemplo" class="carousel-control-prev" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button data-bs-target="#carousel-exemplo" class="carousel-control-next" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+            </div>
+    </section>
+    <section class="section-2">
+        <ul>
+            <li>Forno acende às 5h todos os dias</li>
+            <li>Entrega no bairro até 10h</li>
+            <li>Encomendas com 24h de antecedência</li>
+            <li>Sem conservantes</li>
+        </ul>
+    </section>
+    <section class="section-3">
+        <div class="container">
+            <div id="text-container">
+                <h3>Destaques da vitrine</h3>
+                <p>Ver tudo<i class="bi bi-arrow-right-short"></i></p>
+            </div>
+            <div class="row">
+                <div class="col-12 col-md-6">
+                    <div class="card">
+                        <img src="https://cdn.pixabay.com/photo/2022/09/10/17/27/loaf-7445434_1280.jpg" alt="pao">
+                        <div class="card-body">
+                            <h4 class="card-title">Pão Italiano</h4>
+                            <p class="card-text">Pães italianos preparados com os melhores ingredientes</p>
+                            <div class="price">
+                                <p id="pricing" class="card-text">R$8,99/UN</p>
+                                <button><i class="bi bi-bag-plus-fill"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="card">
+                        <img src="https://cdn.pixabay.com/photo/2026/02/28/15/02/vilkasss-po-10148717_1280.jpg" alt="pao">
+                        <div class="card-body">
+                            <h4 class="card-title">Pão de queijo</h4>
+                            <p class="card-text">Pães de queijo preparados com os melhores ingredientes</p>
+                            <div class="price">
+                                <p id="pricing" class="card-text">R$6,99/100GR</p>
+                                <button><i class="bi bi-bag-plus-fill"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="card">
+                        <img src="https://cdn.pixabay.com/photo/2017/06/23/23/57/bread-2436370_1280.jpg" alt="pao">
+                        <div class="card-body">
+                            <h4 class="card-title">Baguetes</h4>
+                            <p class="card-text">Baguetes preparados com os melhores ingredientes</p>
+                            <div class="price">
+                                <p id="pricing" class="card-text">R$2,99/UN</p>
+                                <button><i class="bi bi-bag-plus-fill"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="card">
+                        <img src="https://cdn.pixabay.com/photo/2018/06/10/20/30/bread-3467243_1280.jpg" alt="pao">
+                        <div class="card-body">
+                            <h4 class="card-title">Pão frances</h4>
+                            <p class="card-text">Pães franceses preparados com os melhores ingredientes</p>
+                            <div class="price">
+                                <p id="pricing" class="card-text">R$14,99/kg</p>
+                                <button><i class="bi bi-bag-plus-fill"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="card">
+                        <img src="https://cdn.pixabay.com/photo/2020/12/06/16/11/ornamentation-5809248_1280.jpg" alt="pao">
+                        <div class="card-body">
+                            <h4 class="card-title">Biscoitos</h4>
+                            <p class="card-text">Biscoitos preparados com os melhores ingredientes</p>
+                            <div class="price">
+                                <p id="pricing" class="card-text">R$5,49/UN</p>
+                                <button><i class="bi bi-bag-plus-fill"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="card">
+                        <img src="https://cdn.pixabay.com/photo/2016/07/11/18/42/bread-1510298_1280.jpg" alt="pao">
+                        <div class="card-body">
+                            <h4 class="card-title">Pão Doce</h4>
+                            <p class="card-text">Pães doces preparados com os melhores ingredientes</p>
+                            <div class="price">
+                                <p id="pricing" class="card-text">R$8,99/UN</p>
+                                <button><i class="bi bi-bag-plus-fill"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-4">
+        <div id="historia" class="container-left">
+            <h2>Nossa história começa antes do amanhecer</h2>
+            <p>Enquanto a cidade dorme, nosso forno já está aceso. São mais de 15 anos acordando cedo para entregar o melhor pão artesanal de São Paulo.</p>
+            <div class="row">
+                <div class="col-6">
+                    <div class="statistics">
+                        <h3>15+</h3>
+                        <p>Anos de tradição</p>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="statistics">
+                        <h3>40+</h3>
+                        <p>Tipos de pão</p>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="statistics">
+                        <h3>4.9★</h3>
+                        <p>Avaliação média</p>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="statistics">
+                        <h3>500+</h3>
+                        <p>Clientes por semana</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-right">
+            <img src="https://cdn.pixabay.com/photo/2020/02/11/21/09/baker-4840960_1280.jpg" alt="padeiro">
+        </div>
+    </section>
+    <section class="section-5">
+            <div class="container">
+                <div id="text-container">
+                    <h3>O que os nossos clientes dizem</h3>
+                </div>
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <p class="card-text" id="rate">★★★★★</p>
+                                <p class="card-text" id="note">
+                                    "O pão de queijo deles mudou minha vida. Nunca mais consegui comer outro pão do mesmo jeito."
+                                </p>
+                                <p class="card-text" id="client">Sarah A.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <p class="card-text" id="rate">★★★★★</p>
+                                <p class="card-text" id="note">
+                                    "Croissant perfeito. Crocante, amanteigado, simplesmente o melhor croissant que já comi em SP."
+                                </p>
+                                <p class="card-text" id="client">Alberto S.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <p class="card-text" id="rate">★★★★★</p>
+                                <p class="card-text" id="note">
+                                    "Encomendei o bolo de laranja para um aniversário. Todo mundo perguntou onde comprei!"
+                                </p>
+                                <p class="card-text" id="client">Marta M.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <p class="card-text" id="rate">★★★★★</p>
+                                <p class="card-text" id="note">
+                                    "O sourdough deles mudou minha vida. Nunca mais consegui comer outro pão do mesmo jeito."
+                                </p>
+                                <p class="card-text" id="client">Mayara A.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <section class="section-6">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <h2>Encomende Conosco</h2>
+                    <form id="encomenda">
+                        <label class="form-label" for="nome">Seu nome:</label>
+                        <input class="form-control" type="text" name="name" id="name" placeholder="nome">
+                        <label class="form-label" for="email">Seu email:</label>
+                        <input class="form-control" type="email" name="email" id="email" placeholder="contato@email.com">
+                        <label class="form-label" for="tel">Seu telefone:</label>
+                        <input class="form-control" type="tel" name="tel" id="tel" placeholder="(00) 0000-0000">
+                        <label class="form-label" for="message">Mensagem:</label>
+                        <textarea class="form-control" name="message" id="message"></textarea>
+                        <button class="btn">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <h2>Via <span>Pane</span></h2>
+        <ul>
+            <li>
+                <a href="#"><i class="bi bi-instagram"></i></a>
+            </li>
+            <li>
+                <a href="#"><i class="bi bi-whatsapp"></i></a>
+            </li>
+            <li>
+                <a href="#"><i class="bi bi-tiktok"></i></a>
+            </li>
+        </ul>
+
+        <p>&copy Todos os direitos reservados a Via pane</p>
+    </footer>
+</body>
+</html>
